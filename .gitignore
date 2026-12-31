@@ -1,0 +1,16 @@
+# Terraform's state and plans hold every ID, and sometimes secrets: they never go into Git
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+crash.log
+crash.*.log
+
+# Real values for variables; the .example files beside them are committed
+*.tfvars
+*.tfvars.json
+
+# Secrets and local settings
+.env
+
+logs/
